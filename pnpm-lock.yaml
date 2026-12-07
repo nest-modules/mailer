@@ -85,8 +85,8 @@ importers:
   packages/mailer:
     dependencies:
       '@css-inline/css-inline':
-        specifier: 0.23.1
-        version: 0.23.1
+        specifier: 0.26.0
+        version: 0.26.0
       '@nestjs/terminus':
         specifier: '>=10.0.0'
         version: 11.1.1(@nestjs/common@12.2.0(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/core@12.2.0)(reflect-metadata@0.2.2)(rxjs@7.8.2)
@@ -854,78 +854,78 @@ packages:
     resolution: {integrity: sha512-IchNf6dN4tHoMFIn/7OE8LWZ19Y6q/67Bmf6vnGREv8RSbBVb9LPJxEcnwrcwX6ixSvaiGoomAUvu4YSxXrVgw==}
     engines: {node: '>=12'}
 
-  '@css-inline/css-inline-android-arm-eabi@0.23.1':
-    resolution: {integrity: sha512-NBuf2IYPsmmNe5NmF4j6d66U52BxaboMBrHgemWi8c+r6VEggDRnW2YRrIqHBeyM4MGqvQGQDJUwldVtIX8caw==}
+  '@css-inline/css-inline-android-arm-eabi@0.26.0':
+    resolution: {integrity: sha512-lTaB+CumGH/9ADDbPP/UfOME9hS8SgM1EwTYN9lTQfGqG1eYrI894JkqTf1onaMZ7HX0WfsE2cFW6fbMq4JjWg==}
     engines: {node: '>= 10'}
     cpu: [arm]
     os: [android]
 
-  '@css-inline/css-inline-android-arm64@0.23.1':
-    resolution: {integrity: sha512-YOY6aD1v2xSxretgEVflGk09f5NrDH98dNkXPJ63n23K8JC2mE6tgreoMpT/bQUM/fEGLHAXPSWED2fkTs71BQ==}
+  '@css-inline/css-inline-android-arm64@0.26.0':
+    resolution: {integrity: sha512-D1fIgzVT/nLUGKL9kpElB6yzvuv3YimZIMqN+8lkudNpxjHHJzJQWlRc10mrhrOyMOCgLfaOVCudwFDIp/IwWw==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [android]
 
-  '@css-inline/css-inline-darwin-arm64@0.23.1':
-    resolution: {integrity: sha512-kZatwX1dbqxznKQkfdgyWFRc8nZO99rqj7k8Ml7WaVkRv4hw7FT+NlMTrvgrEjRRF5NaOU/HZFNgsGKSlw5OQg==}
+  '@css-inline/css-inline-darwin-arm64@0.26.0':
+    resolution: {integrity: sha512-euDX4Gxl578K7AfANVgGPLcYX8l6CDPOnsYUqOuugJIjrrDQMu+zbUtTNqigqL3USwnM48XsUFjkwDfD3zttOQ==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [darwin]
 
-  '@css-inline/css-inline-darwin-x64@0.23.1':
-    resolution: {integrity: sha512-dBKFJU8Txq2XADfnGqDbIK4cudTBSr+EAlGZzuTZZcT6LyG3IWiasTw1wZBBscyLD8OE6/rPuFNqMXI6WZPeLw==}
+  '@css-inline/css-inline-darwin-x64@0.26.0':
+    resolution: {integrity: sha512-9BDwi2sV+cIq/LwhgrgsIjicPdCvDtBlidqSNx5BjdbuQbbx10zGtJWgqT6udlM8rtxXKQ8pgtu7OVeJMgQ59A==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [darwin]
 
-  '@css-inline/css-inline-linux-arm-gnueabihf@0.23.1':
-    resolution: {integrity: sha512-9i/UnL9OQgAiy+XDR9kvyNkaRrxcOunU9kdk7RcbVNlNrmJxUFhsNa84DoDps8Loa0yipm7wmvdJjRvlcHLwPw==}
+  '@css-inline/css-inline-linux-arm-gnueabihf@0.26.0':
+    resolution: {integrity: sha512-YqC2WS7pQWQjt5f6YdpZf+nU5zHj/95Fh6pltDPfY+unLYhg7c/0SfT/3XDcdwGK+5GiOQPDR6qOBqIz9K7WAw==}
     engines: {node: '>= 10'}
     cpu: [arm]
     os: [linux]
 
-  '@css-inline/css-inline-linux-arm64-gnu@0.23.1':
-    resolution: {integrity: sha512-nLFA0w6VNME26XLpsgQbdw5sUnDWaiAlfejW8EZXdbD5hZ9Bke5T680LDBBH/m/EUsKmsAZOAOuU2psS9xgK0w==}
+  '@css-inline/css-inline-linux-arm64-gnu@0.26.0':
+    resolution: {integrity: sha512-uDWJp3dpTDFOv0rB7mU+twRUIdHXBQe+ATYpFEUFnYB3q2s3FIq65gIBpR2FMloyzq7kz978KscwfCo5Nr1x4g==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [linux]
     libc: [glibc]
 
-  '@css-inline/css-inline-linux-arm64-musl@0.23.1':
-    resolution: {integrity: sha512-6//nmftLq/9fxIEh66Efw5m0I3hRy+L7bau8s1UwOcS/61DjGNHopMlW//eePUCt0a9XMCgtOif77GTm9uktcg==}
+  '@css-inline/css-inline-linux-arm64-musl@0.26.0':
+    resolution: {integrity: sha512-VeDTh9wPhaJi48zX6rXVojn12oby2rgn7apyl7zTlSwA10R18dXuKMyOhtrfdnOf1tO6Qc6gW37GkS1VghXzRg==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [linux]
     libc: [musl]
 
-  '@css-inline/css-inline-linux-x64-gnu@0.23.1':
-    resolution: {integrity: sha512-ChCbuzw47KoLUZzcjQdDKKr04fJ0mQfAbck3uvl9qdmRLxMRvXBo8nW72f6ObiflduWn1Aehhhw/91zYMb/Ptw==}
+  '@css-inline/css-inline-linux-x64-gnu@0.26.0':
+    resolution: {integrity: sha512-nZa2PBIFTcee8OVELZ5kCB6TXcpwKg2xg/j0/VItDBKRa+QUn0XBj/N8pNMd/rNEYt+ih7WCszvSPMsyKEP4Ow==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [linux]
     libc: [glibc]
 
-  '@css-inline/css-inline-linux-x64-musl@0.23.1':
-    resolution: {integrity: sha512-Oc1J2cO30AvEduYNqmclxCelNcTW9Z33JFYd0Z6X2D/mFnGoQ305hiw08+FbWm6BlqOEuIHkIMCIFPdPNCqjMw==}
+  '@css-inline/css-inline-linux-x64-musl@0.26.0':
+    resolution: {integrity: sha512-AldkyXuCg9DJ2P9bKZkV886PX+BzU+sW3xhKUR1CpVq0dIzgxUB9KFK6zka4EeLwn9qZYZ118bUVUKyZ5VZucQ==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [linux]
     libc: [musl]
 
-  '@css-inline/css-inline-win32-arm64-msvc@0.23.1':
-    resolution: {integrity: sha512-Ow+uqReICLRQnYriJeROyzsgrn/uBEeVvtgTMpcGPEep/mYIIMnlcVvHuORbZCtqcyWzqJrfkAOEqyto+TN1pQ==}
+  '@css-inline/css-inline-win32-arm64-msvc@0.26.0':
+    resolution: {integrity: sha512-cS84XrzZDfOFLa0remHgZUquFLlZHabl65TThBkDnXcYV50cs2Hkh8ix7cyt0PC5rLUA3SY2F6eankZoZB9V+A==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [win32]
 
-  '@css-inline/css-inline-win32-x64-msvc@0.23.1':
-    resolution: {integrity: sha512-Kc77TUMv4pw5iYTN5Csr8RRQBwrox0NfK56wWoFqaMzgSF6TPmy06CzVa8s6OFsgKmQBGqdJnKSxf5zscRdYPg==}
+  '@css-inline/css-inline-win32-x64-msvc@0.26.0':
+    resolution: {integrity: sha512-lPs1ofPhxCiIA+Fmg4rtnpwuyWqZzOYEuXSEf/Q8x++KgrWX1i8HcW6tBuJjcBXQLGldjPzMRO+9Siv3RrySzg==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [win32]
 
-  '@css-inline/css-inline@0.23.1':
-    resolution: {integrity: sha512-N4ztyLPGDmFB/VZ/kuDsD/d+AAnxfgMVlhuzawZ7CM5ueidmgR2m4Qvi+ackgy2KXkXCAF/2Rzgb2yFOo++neQ==}
+  '@css-inline/css-inline@0.26.0':
+    resolution: {integrity: sha512-lsCqx2+s4oLhpbUhWrL53rOavbe/n+qqMk92fvlq/WeE2HjR2TC6N6Qg2XZZOjbQJbBXAc8K7bqCLPfFKBRISw==}
     engines: {node: '>= 10'}
 
   '@docsearch/css@3.8.2':
@@ -5887,52 +5887,52 @@ snapshots:
     dependencies:
       '@jridgewell/trace-mapping': 0.3.9
 
-  '@css-inline/css-inline-android-arm-eabi@0.23.1':
+  '@css-inline/css-inline-android-arm-eabi@0.26.0':
     optional: true
 
-  '@css-inline/css-inline-android-arm64@0.23.1':
+  '@css-inline/css-inline-android-arm64@0.26.0':
     optional: true
 
-  '@css-inline/css-inline-darwin-arm64@0.23.1':
+  '@css-inline/css-inline-darwin-arm64@0.26.0':
     optional: true
 
-  '@css-inline/css-inline-darwin-x64@0.23.1':
+  '@css-inline/css-inline-darwin-x64@0.26.0':
     optional: true
 
-  '@css-inline/css-inline-linux-arm-gnueabihf@0.23.1':
+  '@css-inline/css-inline-linux-arm-gnueabihf@0.26.0':
     optional: true
 
-  '@css-inline/css-inline-linux-arm64-gnu@0.23.1':
+  '@css-inline/css-inline-linux-arm64-gnu@0.26.0':
     optional: true
 
-  '@css-inline/css-inline-linux-arm64-musl@0.23.1':
+  '@css-inline/css-inline-linux-arm64-musl@0.26.0':
     optional: true
 
-  '@css-inline/css-inline-linux-x64-gnu@0.23.1':
+  '@css-inline/css-inline-linux-x64-gnu@0.26.0':
     optional: true
 
-  '@css-inline/css-inline-linux-x64-musl@0.23.1':
+  '@css-inline/css-inline-linux-x64-musl@0.26.0':
     optional: true
 
-  '@css-inline/css-inline-win32-arm64-msvc@0.23.1':
+  '@css-inline/css-inline-win32-arm64-msvc@0.26.0':
     optional: true
 
-  '@css-inline/css-inline-win32-x64-msvc@0.23.1':
+  '@css-inline/css-inline-win32-x64-msvc@0.26.0':
     optional: true
 
-  '@css-inline/css-inline@0.23.1':
+  '@css-inline/css-inline@0.26.0':
     optionalDependencies:
-      '@css-inline/css-inline-android-arm-eabi': 0.23.1
-      '@css-inline/css-inline-android-arm64': 0.23.1
-      '@css-inline/css-inline-darwin-arm64': 0.23.1
-      '@css-inline/css-inline-darwin-x64': 0.23.1
-      '@css-inline/css-inline-linux-arm-gnueabihf': 0.23.1
-      '@css-inline/css-inline-linux-arm64-gnu': 0.23.1
-      '@css-inline/css-inline-linux-arm64-musl': 0.23.1
-      '@css-inline/css-inline-linux-x64-gnu': 0.23.1
-      '@css-inline/css-inline-linux-x64-musl': 0.23.1
-      '@css-inline/css-inline-win32-arm64-msvc': 0.23.1
-      '@css-inline/css-inline-win32-x64-msvc': 0.23.1
+      '@css-inline/css-inline-android-arm-eabi': 0.26.0
+      '@css-inline/css-inline-android-arm64': 0.26.0
+      '@css-inline/css-inline-darwin-arm64': 0.26.0
+      '@css-inline/css-inline-darwin-x64': 0.26.0
+      '@css-inline/css-inline-linux-arm-gnueabihf': 0.26.0
+      '@css-inline/css-inline-linux-arm64-gnu': 0.26.0
+      '@css-inline/css-inline-linux-arm64-musl': 0.26.0
+      '@css-inline/css-inline-linux-x64-gnu': 0.26.0
+      '@css-inline/css-inline-linux-x64-musl': 0.26.0
+      '@css-inline/css-inline-win32-arm64-msvc': 0.26.0
+      '@css-inline/css-inline-win32-x64-msvc': 0.26.0
 
   '@docsearch/css@3.8.2': {}
 
