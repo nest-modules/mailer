@@ -91,7 +91,7 @@
     "test:interop": "node --test test/nestjs-mail.interop.test.mjs test/outbox.interop.test.mjs"
   },
   "dependencies": {
-    "@css-inline/css-inline": "0.23.1",
+    "@css-inline/css-inline": "0.26.0",
     "glob": "13.0.6",
     "tslib": "^2.8.1"
   },

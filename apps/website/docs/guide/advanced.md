@@ -82,7 +82,7 @@ CMD ["node", "dist/main.js"]
 
 ## Webpack / Custom Bundlers
 
-If you bundle your NestJS app with webpack, the `@css-inline/css-inline` WASM binary may not be included. This is handled automatically in v2.1.x+ via lazy-loading — the binary is loaded at runtime from `node_modules` instead of at build time.
+If you bundle your NestJS app with webpack, the `@css-inline/css-inline` native addon may not be included. This is handled automatically in v2.1.x+ via lazy-loading — the binary is loaded at runtime from `node_modules` instead of at build time.
 
 If you still encounter issues, exclude it from your webpack config:
 
